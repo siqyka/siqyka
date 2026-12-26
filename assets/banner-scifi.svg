@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">SIQYKA — Purple-Green Futuristic HUD</title>
+  <desc id="bannerDesc">Futuristic HUD banner in Unit-01-inspired violet purple, leaf green and crimson accents: segmented concentric rings, dot reticle, dot matrix, status boxes and leader lines for SIQYKA.</desc>
+  <defs>
+    <linearGradient id="hudBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090814"/>
+      <stop offset="0.5" stop-color="#120e26"/>
+      <stop offset="1" stop-color="#191130"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f8f4ff"/>
+      <stop offset="0.52" stop-color="#a886e8"/>
+      <stop offset="1" stop-color="#4be063"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a886e8" stop-opacity="0.22"/>
+      <stop offset="0.65" stop-color="#4be063" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#a886e8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hudGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0 H0 V28" fill="none" stroke="#7c5cc4" stroke-opacity="0.18" stroke-width="1"/>
+    </pattern>
+    <pattern id="majorGrid" width="140" height="140" patternUnits="userSpaceOnUse">
+      <path d="M140 0 H0 V140" fill="none" stroke="#a886e8" stroke-opacity="0.12" stroke-width="1"/>
+    </pattern>
+    <filter id="glowB" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="blurGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+<rect width="1200" height="260" fill="url(#hudBg)"/>
+<rect width="1200" height="260" fill="url(#hudGrid)"/>
+<rect width="1200" height="260" fill="url(#majorGrid)"/>
+<g fill="none" stroke="#a886e8" stroke-opacity="0.1">
+<circle cx="410" cy="130" r="118" stroke-dasharray="4 6"/><circle cx="410" cy="130" r="142" stroke-dasharray="2 8"/>
+<path d="M0 252 H300 L330 228 H560 M960 8 H1180 M0 12 H190"/>
+</g>
+<circle cx="410" cy="130" r="125" fill="url(#coreGlow)"/>
+<g fill="none" stroke="#a886e8" stroke-width="2" opacity="0.85">
+<path d="M10 30 V10 H30"/><path d="M1190 30 V10 H1170"/>
+</g>
+<path d="M24 58 V36 L40 20 H206 L220 30 H292" fill="none" stroke="#a886e8" stroke-width="2.2"/>
+<path d="M34 58 V40 L44 30 H202 L216 40 H278" fill="none" stroke="#a886e8" stroke-opacity="0.45" stroke-width="1"/>
+<rect x="38" y="24" width="54" height="32" fill="#120d24" stroke="#4be063" stroke-width="1.6"/>
+<text x="65" y="35" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="7.5" letter-spacing="1" fill="#cbb8f5">LINK</text>
+<text x="65" y="49" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#7be88a">100%</text>
+<line x1="102" y1="30" x2="110" y2="30" stroke="#a886e8" stroke-width="1.4" opacity="0.75"/>
+<line x1="102" y1="36" x2="110" y2="36" stroke="#a886e8" stroke-width="1.4" opacity="0.75"/>
+<line x1="102" y1="42" x2="110" y2="42" stroke="#a886e8" stroke-width="1.4" opacity="0.75"/>
+<line x1="102" y1="48" x2="110" y2="48" stroke="#a886e8" stroke-width="1.4" opacity="0.75"/>
+<circle cx="128" cy="39" r="11" fill="#4d3885" fill-opacity="0.45" stroke="#a886e8" stroke-width="1.5"/>
+<circle cx="128" cy="39" r="5" fill="#4be063" filter="url(#glowB)"/>
+<circle cx="160" cy="39" r="11" fill="#4d3885" fill-opacity="0.45" stroke="#a886e8" stroke-width="1.5"/>
+<circle cx="160" cy="39" r="5" fill="#4be063" filter="url(#glowB)"/>
+<circle cx="192" cy="39" r="11" fill="#4d3885" fill-opacity="0.45" stroke="#a886e8" stroke-width="1.5"/>
+<circle cx="192" cy="39" r="5" fill="#4be063" filter="url(#glowB)"/>
+<line x1="18" y1="80" x2="18" y2="172" stroke="#a886e8" stroke-width="1.2" opacity="0.7"/>
+<line x1="18" y1="80" x2="23" y2="80" stroke="#a886e8" stroke-width="1" opacity="0.6"/>
+<line x1="18" y1="88" x2="21" y2="88" stroke="#a886e8" stroke-width="1" opacity="0.6"/>
+<line x1="18" y1="96" x2="23" y2="96" stroke="#a886e8" stroke-width="1" opacity="0.6"/>
+<line x1="18" y1="104" x2="21" y2="104" stroke="#a886e8" stroke-width="1" opacity="0.6"/>
+<line x1="18" y1="112" x2="23" y2="112" stroke="#a886e8" stroke-width="1" opacity="0.6"/>
+<line x1="18" y1="120" x2="21" y2="120" stroke="#a886e8" stroke-width="1" opacity="0.6"/>
+<line x1="18" y1="128" x2="23" y2="128" stroke="#a886e8" stroke-width="1" opacity="0.6"/>
+<line x1="18" y1="136" x2="21" y2="136" stroke="#a886e8" stroke-width="1" opacity="0.6"/>
+<line x1="18" y1="144" x2="23" y2="144" stroke="#a886e8" stroke-width="1" opacity="0.6"/>
+<line x1="18" y1="152" x2="21" y2="152" stroke="#a886e8" stroke-width="1" opacity="0.6"/>
+<line x1="18" y1="160" x2="23" y2="160" stroke="#a886e8" stroke-width="1" opacity="0.6"/>
+<line x1="18" y1="168" x2="21" y2="168" stroke="#a886e8" stroke-width="1" opacity="0.6"/>
+<circle cx="32" cy="86" r="4.4" fill="#a886e8" opacity="0.38"/>
+<circle cx="48" cy="86" r="4.4" fill="#a886e8" opacity="0.51"/>
+<circle cx="64" cy="86" r="4.4" fill="#a886e8" opacity="0.63"/>
+<circle cx="80" cy="86" r="4.4" fill="#a886e8" opacity="0.76"/>
+<circle cx="96" cy="86" r="4.4" fill="#a886e8" opacity="0.88"/>
+<circle cx="112" cy="86" r="4.4" fill="#a886e8" opacity="0.38"/>
+<circle cx="128" cy="86" r="4.4" fill="#4be063" opacity="0.51"/>
+<circle cx="32" cy="99" r="4.4" fill="#a886e8" opacity="0.51"/>
+<circle cx="48" cy="99" r="4.4" fill="#a886e8" opacity="0.63"/>
+<circle cx="64" cy="99" r="4.4" fill="#a886e8" opacity="0.76"/>
+<circle cx="80" cy="99" r="4.4" fill="#a886e8" opacity="0.88"/>
+<circle cx="96" cy="99" r="4.4" fill="#a886e8" opacity="0.38"/>
+<circle cx="112" cy="99" r="4.4" fill="#a886e8" opacity="0.51"/>
+<circle cx="128" cy="99" r="4.4" fill="#a886e8" opacity="0.63"/>
+<circle cx="32" cy="112" r="4.4" fill="#a886e8" opacity="0.63"/>
+<circle cx="48" cy="112" r="4.4" fill="#a886e8" opacity="0.76"/>
+<circle cx="64" cy="112" r="4.4" fill="#a886e8" opacity="0.88"/>
+<circle cx="80" cy="112" r="4.4" fill="#a886e8" opacity="0.38"/>
+<circle cx="96" cy="112" r="4.4" fill="#a886e8" opacity="0.51"/>
+<circle cx="112" cy="112" r="4.4" fill="#a886e8" opacity="0.63"/>
+<circle cx="128" cy="112" r="4.4" fill="#a886e8" opacity="0.76"/>
+<circle cx="32" cy="125" r="4.4" fill="#a886e8" opacity="0.76"/>
+<circle cx="48" cy="125" r="4.4" fill="#a886e8" opacity="0.88"/>
+<circle cx="64" cy="125" r="4.4" fill="#a886e8" opacity="0.38"/>
+<circle cx="80" cy="125" r="4.4" fill="#a886e8" opacity="0.51"/>
+<circle cx="96" cy="125" r="4.4" fill="#a886e8" opacity="0.63"/>
+<circle cx="112" cy="125" r="4.4" fill="#a886e8" opacity="0.76"/>
+<circle cx="128" cy="125" r="4.4" fill="#a886e8" opacity="0.88"/>
+<circle cx="32" cy="138" r="4.4" fill="#a886e8" opacity="0.88"/>
+<circle cx="48" cy="138" r="4.4" fill="#a886e8" opacity="0.38"/>
+<circle cx="64" cy="138" r="4.4" fill="#a886e8" opacity="0.51"/>
+<circle cx="80" cy="138" r="4.4" fill="#a886e8" opacity="0.63"/>
+<circle cx="96" cy="138" r="4.4" fill="#a886e8" opacity="0.76"/>
+<circle cx="112" cy="138" r="4.4" fill="#a886e8" opacity="0.88"/>
+<circle cx="128" cy="138" r="4.4" fill="#a886e8" opacity="0.38"/>
+<circle cx="32" cy="151" r="4.4" fill="#a886e8" opacity="0.38"/>
+<circle cx="48" cy="151" r="4.4" fill="#a886e8" opacity="0.51"/>
+<circle cx="64" cy="151" r="4.4" fill="#a886e8" opacity="0.63"/>
+<circle cx="80" cy="151" r="4.4" fill="#a886e8" opacity="0.76"/>
+<circle cx="96" cy="151" r="4.4" fill="#a886e8" opacity="0.88"/>
+<circle cx="112" cy="151" r="4.4" fill="#a886e8" opacity="0.38"/>
+<circle cx="128" cy="151" r="4.4" fill="#a886e8" opacity="0.51"/>
+<circle cx="32" cy="164" r="4.4" fill="#a886e8" opacity="0.51"/>
+<circle cx="48" cy="164" r="4.4" fill="#a886e8" opacity="0.63"/>
+<circle cx="64" cy="164" r="4.4" fill="#a886e8" opacity="0.76"/>
+<circle cx="80" cy="164" r="4.4" fill="#a886e8" opacity="0.88"/>
+<circle cx="96" cy="164" r="4.4" fill="#a886e8" opacity="0.38"/>
+<circle cx="112" cy="164" r="4.4" fill="#a886e8" opacity="0.51"/>
+<circle cx="128" cy="164" r="4.4" fill="#a886e8" opacity="0.63"/>
+<text x="28" y="183" font-family="Consolas, Menlo, monospace" font-size="8.5" letter-spacing="1.5" fill="#cbb8f5">IO MATRIX</text>
+<rect x="22" y="194" width="84" height="40" fill="#7c5cc4" fill-opacity="0.2" stroke="#a886e8" stroke-width="1.2"/>
+<rect x="26" y="200" width="3" height="28" fill="#a886e8"/>
+<rect x="99" y="200" width="2" height="28" fill="#a886e8" opacity="0.5"/>
+<text x="64" y="210" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="8.5" letter-spacing="1.5" fill="#cbb8f5">CORE</text>
+<text x="64" y="226" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#7be88a">98%</text>
+<rect x="114" y="194" width="84" height="40" fill="#7c5cc4" fill-opacity="0.2" stroke="#a886e8" stroke-width="1.2"/>
+<rect x="118" y="200" width="3" height="28" fill="#a886e8"/>
+<rect x="191" y="200" width="2" height="28" fill="#a886e8" opacity="0.5"/>
+<text x="156" y="210" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="8.5" letter-spacing="1.5" fill="#cbb8f5">LINK</text>
+<text x="156" y="226" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#f4f0ff">SFTP</text>
+<rect x="206" y="194" width="84" height="40" fill="#7c5cc4" fill-opacity="0.2" stroke="#a886e8" stroke-width="1.2"/>
+<rect x="210" y="200" width="3" height="28" fill="#a886e8"/>
+<rect x="283" y="200" width="2" height="28" fill="#a886e8" opacity="0.5"/>
+<text x="248" y="210" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="8.5" letter-spacing="1.5" fill="#cbb8f5">NODE</text>
+<text x="248" y="226" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1" fill="#7be88a">20+</text>
+<polyline points="176,100 292,100 335,83" fill="none" stroke="#cbb8f5" stroke-width="1.2" opacity="0.85"/>
+<rect x="168" y="96" width="8" height="8" fill="#4be063"/>
+<text x="184" y="104" font-family="Consolas, Menlo, monospace" font-size="10.5" letter-spacing="1" fill="#cbb8f5">SFTP // LINK</text>
+<polyline points="176,164 292,164 335,177" fill="none" stroke="#cbb8f5" stroke-width="1.2" opacity="0.85"/>
+<rect x="168" y="160" width="8" height="8" fill="#4be063"/>
+<text x="184" y="168" font-family="Consolas, Menlo, monospace" font-size="10.5" letter-spacing="1" fill="#cbb8f5">SSH // EXEC</text>
+<polygon points="497.3,151.8 509.0,154.7 505.2,166.6 494.0,162.3" fill="#7c5cc4" opacity="0.95"/>
+<polygon points="491.6,168.0 502.4,173.1 496.5,184.1 486.3,177.7" fill="#7c5cc4" opacity="0.95"/>
+<polygon points="482.8,182.9 492.5,190.0 484.6,199.6 475.8,191.4" fill="#7c5cc4" opacity="0.95"/>
+<polygon points="471.4,195.8 479.6,204.6 470.0,212.5 462.9,202.8" fill="#7c5cc4" opacity="0.95"/>
+<polygon points="457.7,206.3 464.1,216.5 453.1,222.4 448.0,211.6" fill="#7c5cc4" opacity="0.95"/>
+<polygon points="442.3,214.0 446.6,225.2 434.7,229.0 431.8,217.3" fill="#7c5cc4" opacity="0.95"/>
+<path d="M440.10 47.31 A88 88 0 0 1 497.14 117.75 L475.36 120.81 A66 66 0 0 0 432.57 67.98 Z" fill="#7c5cc4" opacity="0.95"/>
+<path d="M497.88 125.39 A88 88 0 0 1 491.59 162.97 L471.19 154.72 A66 66 0 0 0 475.91 126.55 Z" fill="#4be063" opacity="1.0"/>
+<path d="M425.28 216.66 A88 88 0 0 1 388.71 215.39 L394.03 194.04 A66 66 0 0 0 421.46 195.00 Z" fill="#e03c4d" opacity="0.95"/>
+<path d="M377.03 211.59 A88 88 0 0 1 344.60 188.88 L360.95 174.16 A66 66 0 0 0 385.28 191.19 Z" fill="#7c5cc4" opacity="0.95"/>
+<path d="M338.81 181.73 A88 88 0 0 1 330.24 92.81 L350.18 102.11 A66 66 0 0 0 356.60 168.79 Z" fill="#7c5cc4" opacity="0.95"/>
+<path d="M334.57 84.68 A88 88 0 0 1 425.28 43.34 L421.46 65.00 A66 66 0 0 0 353.43 96.01 Z" fill="#7c5cc4" opacity="0.95"/>
+<g transform="translate(456.3 68.5) rotate(37)">
+<rect x="-14" y="-13" width="28" height="26" rx="2" fill="#4be063" filter="url(#glowB)"/>
+<circle cx="2" cy="0" r="6" fill="#120d24"/>
+</g>
+<circle cx="410" cy="130" r="62" fill="none" stroke="#4be063" stroke-width="2.4" pathLength="100" stroke-dasharray="92 8" transform="rotate(-96 410 130)" filter="url(#glowB)"/>
+<circle cx="410" cy="130" r="58" fill="none" stroke="#4be063" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="3 5"/>
+<path d="M460.23 143.46 A52 52 0 0 1 409.09 181.99 L409.23 173.99 A44 44 0 0 0 452.50 141.39 Z" fill="#a886e8" opacity="0.7"/>
+<path d="M373.23 166.77 A52 52 0 0 1 365.43 103.22 L372.28 107.34 A44 44 0 0 0 378.89 161.11 Z" fill="#a886e8" opacity="0.7"/>
+<path d="M396.54 79.77 A52 52 0 0 1 455.48 104.79 L448.48 108.67 A44 44 0 0 0 398.61 87.50 Z" fill="#a886e8" opacity="0.7"/>
+<circle cx="444.24" cy="137.28" r="2.8" fill="#7be88a" filter="url(#glowB)"/>
+<circle cx="437.69" cy="151.41" r="2.8" fill="#7be88a" filter="url(#glowB)"/>
+<circle cx="425.66" cy="161.30" r="2.8" fill="#7be88a" filter="url(#glowB)"/>
+<circle cx="410.52" cy="165.00" r="2.8" fill="#7be88a" filter="url(#glowB)"/>
+<circle cx="395.29" cy="161.76" r="2.8" fill="#7be88a" filter="url(#glowB)"/>
+<circle cx="382.97" cy="152.23" r="2.8" fill="#7be88a" filter="url(#glowB)"/>
+<circle cx="376.00" cy="138.30" r="2.8" fill="#7be88a" filter="url(#glowB)"/>
+<circle cx="375.76" cy="122.72" r="2.8" fill="#7be88a" filter="url(#glowB)"/>
+<circle cx="382.31" cy="108.59" r="2.8" fill="#7be88a" filter="url(#glowB)"/>
+<circle cx="394.34" cy="98.70" r="2.8" fill="#7be88a" filter="url(#glowB)"/>
+<circle cx="409.48" cy="95.00" r="2.8" fill="#7be88a" filter="url(#glowB)"/>
+<circle cx="424.71" cy="98.24" r="2.8" fill="#7be88a" filter="url(#glowB)"/>
+<circle cx="437.03" cy="107.77" r="2.8" fill="#7be88a" filter="url(#glowB)"/>
+<circle cx="444.00" cy="121.70" r="2.8" fill="#7be88a" filter="url(#glowB)"/>
+<g stroke="#cbb8f5" stroke-width="1.4" opacity="0.92">
+<line x1="415.0" y1="130.0" x2="432.0" y2="130.0"/>
+<line x1="413.5" y1="133.5" x2="419.9" y2="139.9"/>
+<line x1="410.0" y1="135.0" x2="410.0" y2="152.0"/>
+<line x1="406.5" y1="133.5" x2="400.1" y2="139.9"/>
+<line x1="405.0" y1="130.0" x2="388.0" y2="130.0"/>
+<line x1="406.5" y1="126.5" x2="400.1" y2="120.1"/>
+<line x1="410.0" y1="125.0" x2="410.0" y2="108.0"/>
+<line x1="413.5" y1="126.5" x2="419.9" y2="120.1"/>
+</g>
+<circle cx="410" cy="130" r="3.6" fill="#e03c4d" filter="url(#glowB)"/>
+<line x1="362.5" y1="47.7" x2="360.5" y2="44.3" stroke="#7be88a" stroke-width="1.4"/>
+<line x1="371.4" y1="43.2" x2="369.7" y2="39.6" stroke="#7be88a" stroke-width="1.4"/>
+<line x1="380.6" y1="39.6" x2="379.4" y2="35.8" stroke="#7be88a" stroke-width="1.4"/>
+<line x1="390.2" y1="37.1" x2="389.4" y2="33.2" stroke="#7be88a" stroke-width="1.4"/>
+<line x1="400.1" y1="35.5" x2="399.7" y2="31.5" stroke="#7be88a" stroke-width="1.4"/>
+<line x1="410.0" y1="35.0" x2="410.0" y2="31.0" stroke="#7be88a" stroke-width="1.4"/>
+<line x1="419.9" y1="35.5" x2="420.3" y2="31.5" stroke="#7be88a" stroke-width="1.4"/>
+<line x1="429.8" y1="37.1" x2="430.6" y2="33.2" stroke="#7be88a" stroke-width="1.4"/>
+<line x1="439.4" y1="39.6" x2="440.6" y2="35.8" stroke="#7be88a" stroke-width="1.4"/>
+<line x1="448.6" y1="43.2" x2="450.3" y2="39.6" stroke="#7be88a" stroke-width="1.4"/>
+<path d="M566 34 L580 20 H748 M806 20 H922 L940 38 V166" fill="none" stroke="#a886e8" stroke-width="2.2"/>
+<path d="M578 36 L590 28 H736 M816 28 H914 L930 44 V152" fill="none" stroke="#a886e8" stroke-opacity="0.45" stroke-width="1"/>
+<path d="M566 204 H748 M814 204 H926 L940 190" fill="none" stroke="#a886e8" stroke-width="2"/>
+<rect x="584" y="41" width="8" height="8" fill="#e03c4d"/>
+<text x="600" y="50" font-family="Consolas, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#cbb8f5">DSH // EXTENSION DECK</text>
+<text x="584" y="116" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="6" fill="#a886e8" opacity="0.4" filter="url(#blurGlow)">SIQYKA</text>
+<text x="584" y="116" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="6" fill="url(#titleGrad)">SIQYKA</text>
+<text x="588" y="149" font-family="Consolas, Menlo, monospace" font-size="19" font-weight="700" letter-spacing="2.5" fill="#7be88a">// shiqyka</text>
+<line x1="742" y1="143" x2="922" y2="143" stroke="#a886e8" stroke-width="1.4" opacity="0.85"/>
+<rect x="920" y="139" width="8" height="8" fill="#4be063"/>
+<path d="M584 166 H686 L694 174 V200 H584 Z" fill="#7c5cc4" fill-opacity="0.2" stroke="#a886e8" stroke-width="1.3"/>
+<text x="598" y="188" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#f4f0ff">SSH</text>
+<rect x="666" y="177" width="14" height="14" fill="none" stroke="#a886e8" stroke-width="1.2"/>
+<rect x="670" y="181" width="6" height="6" fill="#4be063" filter="url(#glowB)"/>
+<path d="M704 166 H806 L814 174 V200 H704 Z" fill="#7c5cc4" fill-opacity="0.2" stroke="#a886e8" stroke-width="1.3"/>
+<text x="718" y="188" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#f4f0ff">SFTP</text>
+<rect x="786" y="177" width="14" height="14" fill="none" stroke="#cbb8f5" stroke-width="1.4"/>
+<path d="M824 166 H926 L934 174 V200 H824 Z" fill="#7c5cc4" fill-opacity="0.2" stroke="#a886e8" stroke-width="1.3"/>
+<text x="838" y="188" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="2" fill="#f4f0ff">EXEC</text>
+<rect x="906" y="177" width="14" height="14" fill="none" stroke="#a886e8" stroke-width="1.2"/>
+<rect x="910" y="181" width="6" height="6" fill="#4be063" filter="url(#glowB)"/>
+<path d="M964 18 H1156 L1176 38 V128 L1164 140 V158 H1140" fill="none" stroke="#a886e8" stroke-width="2.2"/>
+<path d="M976 24 H1148 L1166 42 V118" fill="none" stroke="#a886e8" stroke-opacity="0.45" stroke-width="1"/>
+<path d="M974 26 H1116 L1122 32 V46 H974 Z" fill="#7c5cc4" fill-opacity="0.22" stroke="#a886e8" stroke-width="1.2"/>
+<text x="984" y="40" font-family="Consolas, Menlo, monospace" font-size="10" letter-spacing="1.5" fill="#cbb8f5">REPO</text>
+<rect x="1096" y="31" width="11" height="11" fill="#0e0a1d" stroke="#cbb8f5" stroke-width="1"/>
+<rect x="1099.5" y="34.5" width="4" height="4" fill="#4be063"/>
+<path d="M974 54 H1116 L1122 60 V74 H974 Z" fill="#7c5cc4" fill-opacity="0.22" stroke="#a886e8" stroke-width="1.2"/>
+<text x="984" y="68" font-family="Consolas, Menlo, monospace" font-size="10" letter-spacing="1.5" fill="#cbb8f5">BUILD</text>
+<rect x="1096" y="59" width="11" height="11" fill="#0e0a1d" stroke="#cbb8f5" stroke-width="1"/>
+<path d="M974 82 H1116 L1122 88 V102 H974 Z" fill="#7c5cc4" fill-opacity="0.22" stroke="#a886e8" stroke-width="1.2"/>
+<text x="984" y="96" font-family="Consolas, Menlo, monospace" font-size="10" letter-spacing="1.5" fill="#cbb8f5">PLUGIN</text>
+<rect x="1096" y="87" width="11" height="11" fill="#0e0a1d" stroke="#cbb8f5" stroke-width="1"/>
+<path d="M974 110 H1116 L1122 116 V130 H974 Z" fill="#7c5cc4" fill-opacity="0.22" stroke="#a886e8" stroke-width="1.2"/>
+<text x="984" y="124" font-family="Consolas, Menlo, monospace" font-size="10" letter-spacing="1.5" fill="#cbb8f5">SKILLS</text>
+<rect x="1096" y="115" width="11" height="11" fill="#0e0a1d" stroke="#cbb8f5" stroke-width="1"/>
+<rect x="1134.0" y="30" width="4" height="28" fill="#4be063" filter="url(#glowB)"/>
+<rect x="1139.5" y="30" width="4" height="28" fill="#4be063" filter="url(#glowB)"/>
+<rect x="1145.0" y="30" width="4" height="28" fill="#4be063" filter="url(#glowB)"/>
+<rect x="1150.5" y="30" width="4" height="28" fill="#4be063" filter="url(#glowB)"/>
+<path d="M968 142 H1136 L1152 158 V198 H968 Z" fill="#7c5cc4" fill-opacity="0.3" stroke="#a886e8" stroke-width="1.2"/>
+<rect x="968" y="142" width="30" height="3" fill="#4be063"/>
+<text x="980" y="162" font-family="Consolas, Menlo, monospace" font-size="10" letter-spacing="0.8" fill="#f4f0ff">&gt; SFTP DIRECT LINK</text>
+<text x="980" y="178" font-family="Consolas, Menlo, monospace" font-size="10" letter-spacing="0.8" fill="#f4f0ff">&gt; 11 REMOTE TOOLS</text>
+<text x="980" y="194" font-family="Consolas, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.8" fill="#7be88a">&gt; STATUS: ONLINE</text>
+<line x1="1004.0" y1="228.0" x2="1009.0" y2="228.0" stroke="#a886e8" stroke-width="2.4"/>
+<line x1="1002.1" y1="235.0" x2="1006.5" y2="237.5" stroke="#a886e8" stroke-width="2.4"/>
+<line x1="997.0" y1="240.1" x2="999.5" y2="244.5" stroke="#a886e8" stroke-width="2.4"/>
+<line x1="990.0" y1="242.0" x2="990.0" y2="247.0" stroke="#a886e8" stroke-width="2.4"/>
+<line x1="983.0" y1="240.1" x2="980.5" y2="244.5" stroke="#a886e8" stroke-width="2.4"/>
+<line x1="977.9" y1="235.0" x2="973.5" y2="237.5" stroke="#a886e8" stroke-width="2.4"/>
+<line x1="976.0" y1="228.0" x2="971.0" y2="228.0" stroke="#a886e8" stroke-width="2.4"/>
+<line x1="977.9" y1="221.0" x2="973.5" y2="218.5" stroke="#a886e8" stroke-width="2.4"/>
+<line x1="983.0" y1="215.9" x2="980.5" y2="211.5" stroke="#a886e8" stroke-width="2.4"/>
+<line x1="990.0" y1="214.0" x2="990.0" y2="209.0" stroke="#a886e8" stroke-width="2.4"/>
+<line x1="997.0" y1="215.9" x2="999.5" y2="211.5" stroke="#a886e8" stroke-width="2.4"/>
+<line x1="1002.1" y1="221.0" x2="1006.5" y2="218.5" stroke="#a886e8" stroke-width="2.4"/>
+<circle cx="990" cy="228" r="19" fill="none" stroke="#4be063" stroke-width="2" pathLength="100" stroke-dasharray="42 58" transform="rotate(110 990 228)"/>
+<circle cx="990" cy="228" r="8" fill="none" stroke="#cbb8f5" stroke-width="1.2"/>
+<circle cx="990" cy="228" r="2.5" fill="#e03c4d"/>
+<text x="1018" y="233" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="700" font-style="italic" letter-spacing="0.5" fill="#7be88a">Starship HUD</text>
+</svg>
